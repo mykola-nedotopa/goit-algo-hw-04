@@ -1,3 +1,4 @@
 dist/
 test_source/
 __pycache__/
+.venv/
